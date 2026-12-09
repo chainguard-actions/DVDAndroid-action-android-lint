@@ -1,4 +1,4 @@
-FROM alpine:3.11
+FROM alpine:3.11@sha256:bcae378eacedab83da66079d9366c8f5df542d7ed9ab23bf487e3e1a8481375d
 
 RUN apk --no-cache --update add git python3 \
     && rm -rf /var/cache/apk/*
